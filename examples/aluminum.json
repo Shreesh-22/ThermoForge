@@ -1,0 +1,48 @@
+{
+  "format": "thermoforge-project",
+  "version": 1,
+  "savedAt": "2026-12-24T22:21:31.697Z",
+  "config": {
+    "id": "ex-aluminum",
+    "name": "Direct aluminum cold plate",
+    "power": 700,
+    "sourceWidth": 0.026000000000000002,
+    "sourceLength": 0.0313,
+    "hotspotShare": 0,
+    "hotspotSize": 0.3,
+    "coolantTempC": 40,
+    "h": 20000,
+    "targetTempC": 85,
+    "model": "3d",
+    "layers": [
+      {
+        "id": "die",
+        "label": "Processor die",
+        "materialId": "si",
+        "thickness": 0.0007750000000000001,
+        "width": 0.026000000000000002,
+        "length": 0.0313,
+        "contact": 0
+      },
+      {
+        "id": "tim1",
+        "label": "Die interface",
+        "materialId": "grease",
+        "thickness": 0.000049999999999999996,
+        "width": 0.026000000000000002,
+        "length": 0.0313,
+        "contact": 8.299999999999999e-7
+      },
+      {
+        "id": "plate",
+        "label": "Cold plate base",
+        "materialId": "al6061",
+        "thickness": 0.005,
+        "width": 0.08,
+        "length": 0.08,
+        "contact": 0
+      }
+    ]
+  },
+  "customMaterials": []
+}

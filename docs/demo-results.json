@@ -1,0 +1,64 @@
+{
+  "conditions": {
+    "powerW": 700,
+    "dieAreaMm2": 814,
+    "coolantC": 40,
+    "hWm2K": 20000,
+    "limitC": 85
+  },
+  "baseline": {
+    "peakC": 92.87,
+    "resistanceKW": 0.07553,
+    "massG": 285.8,
+    "thicknessMm": 6.9,
+    "p5C": 92,
+    "p95C": 98.7
+  },
+  "optimized": {
+    "peakC": 84.29,
+    "resistanceKW": 0.06327,
+    "massG": 131.1,
+    "thicknessMm": 3.38,
+    "p5C": 81.2,
+    "p95C": 89.4,
+    "stack": [
+      {
+        "layer": "Processor die",
+        "material": "Silicon",
+        "thicknessMm": 0.775
+      },
+      {
+        "layer": "Die interface",
+        "material": "Indium solder TIM",
+        "thicknessMm": 0.05
+      },
+      {
+        "layer": "Heat spreader",
+        "material": "Copper C11000",
+        "thicknessMm": 0.5
+      },
+      {
+        "layer": "Plate interface",
+        "material": "Indium solder TIM",
+        "thicknessMm": 0.05
+      },
+      {
+        "layer": "Cold plate base",
+        "material": "Copper C11000",
+        "thicknessMm": 2
+      }
+    ]
+  },
+  "chanceOptimizedCooler": 1,
+  "chanceOptimizedMeetsLimit": 0.53,
+  "search": {
+    "method": "Seeded evolutionary search",
+    "searchSpace": 72600,
+    "evaluated": 3000,
+    "feasible": 102,
+    "rejectedEarly": 661,
+    "seed": 42,
+    "note": "The space is larger than the evaluation budget, so the result is the best found, not a proven optimum."
+  },
+  "reason": "Changes die interface to Indium solder TIM, heat spreader thickness to 0.5 mm, plate interface to Indium solder TIM, cold plate base thickness to 2 mm. Peak temperature falls 8.6 K and mass drops 54%. The largest single gain, 8.0 K, comes from the plate interface. Ranked first with temperature weighted highest."
+}

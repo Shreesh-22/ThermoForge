@@ -1,0 +1,898 @@
+{
+ "note": "Exported from src/data/materials.ts. SI units; contactDefault in m²·K/W.",
+ "materials": [
+  {
+   "id": "cu",
+   "name": "Copper C11000",
+   "category": "Metal",
+   "roles": [
+    "solid"
+   ],
+   "kz": 388,
+   "kxy": 388,
+   "kRange": [
+    0.97,
+    1.03
+   ],
+   "density": 8960,
+   "cp": 385,
+   "maxTempC": null,
+   "electrical": "conductor",
+   "costPerKg": 10.802650847059002,
+   "carbonPerKg": 3.52,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.0001,
+   "maxThickness": 0.02,
+   "applications": "Cold plates, integrated heat spreaders, vapor chamber shells.",
+   "color": "#c77b4a",
+   "finish": "metal",
+   "sources": [
+    {
+     "property": "Conductivity",
+     "ref": "digikey"
+    },
+    {
+     "property": "Conductivity, upper range",
+     "ref": "copperorg"
+    },
+    {
+     "property": "Density",
+     "ref": "nistdens"
+    },
+    {
+     "property": "Specific heat (cited value)",
+     "ref": "sandia"
+    },
+    {
+     "property": "Price",
+     "ref": "usgs"
+    },
+    {
+     "property": "Embodied carbon",
+     "ref": "ica"
+    }
+   ],
+   "assumptions": [
+    "Price is for cathode metal, not a machined part."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "al6061",
+   "name": "Aluminum 6061-T6",
+   "category": "Metal",
+   "roles": [
+    "solid"
+   ],
+   "kz": 167,
+   "kxy": 167,
+   "kRange": [
+    0.93,
+    1.02
+   ],
+   "density": 2699,
+   "cp": 954,
+   "maxTempC": null,
+   "electrical": "conductor",
+   "costPerKg": 3.9683207193277963,
+   "carbonPerKg": 14.8,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.0003,
+   "maxThickness": 0.02,
+   "applications": "Lightweight cold plates and heat sinks.",
+   "color": "#b9c3cf",
+   "finish": "metal",
+   "sources": [
+    {
+     "property": "Conductivity",
+     "ref": "digikey"
+    },
+    {
+     "property": "Conductivity, lower range; specific heat",
+     "ref": "nist6061"
+    },
+    {
+     "property": "Density (pure aluminum)",
+     "ref": "nistdens"
+    },
+    {
+     "property": "Price",
+     "ref": "usgs"
+    },
+    {
+     "property": "Embodied carbon",
+     "ref": "iai"
+    }
+   ],
+   "assumptions": [
+    "Density of pure aluminum used for the alloy.",
+    "Price and carbon are for primary ingot, not alloyed plate."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "graphite",
+   "name": "Isotropic graphite AXF-5Q",
+   "category": "Carbon",
+   "roles": [
+    "solid"
+   ],
+   "kz": 95,
+   "kxy": 95,
+   "kRange": [
+    0.9,
+    1.1
+   ],
+   "density": 1780,
+   "cp": null,
+   "maxTempC": 450,
+   "maxTempNote": "Oxidation threshold in air",
+   "electrical": "conductor",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.0005,
+   "maxThickness": 0.02,
+   "applications": "Lightweight machinable spreaders.",
+   "color": "#4a4f57",
+   "finish": "matte",
+   "sources": [
+    {
+     "property": "Conductivity, density, temperature limit",
+     "ref": "poco"
+    }
+   ],
+   "assumptions": [
+    "Supplier lists conductivity as an estimated value.",
+    "About 20% porosity: not leak-tight without sealing."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "pgs100",
+   "name": "Pyrolytic graphite sheet, 100 µm",
+   "category": "Carbon",
+   "roles": [
+    "solid"
+   ],
+   "kz": 15,
+   "kxy": 700,
+   "kRange": [
+    0.85,
+    1.15
+   ],
+   "density": 850,
+   "cp": null,
+   "maxTempC": 400,
+   "electrical": "conductor",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0.000002,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.00007,
+   "maxThickness": 0.00013,
+   "applications": "Thin in-plane heat spreading. Not a structural part.",
+   "color": "#2c3138",
+   "finish": "matte",
+   "sources": [
+    {
+     "property": "In-plane conductivity, density, temperature limit",
+     "ref": "panasonic"
+    },
+    {
+     "property": "Through-plane conductivity",
+     "ref": "panasonic05"
+    }
+   ],
+   "assumptions": [
+    "Strongly anisotropic: about 47 times more conductive in plane than through it.",
+    "Through-plane value is an approximate figure from an older document for the same thickness."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "si",
+   "name": "Silicon",
+   "category": "Semiconductor",
+   "roles": [
+    "die",
+    "solid"
+   ],
+   "kz": 130,
+   "kxy": 130,
+   "kRange": [
+    0.75,
+    1.15
+   ],
+   "density": 2329,
+   "cp": 700,
+   "maxTempC": null,
+   "electrical": "semiconductor",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.000049999999999999996,
+   "maxThickness": 0.002,
+   "applications": "Processor die.",
+   "color": "#6f7f9c",
+   "finish": "crystal",
+   "sources": [
+    {
+     "property": "All properties",
+     "ref": "ioffe"
+    }
+   ],
+   "assumptions": [
+    "Room-temperature value. Conductivity falls as silicon warms, so the uncertainty range is skewed low."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "sic",
+   "name": "Silicon carbide, sintered",
+   "category": "Ceramic",
+   "roles": [
+    "solid"
+   ],
+   "kz": 114,
+   "kxy": 114,
+   "kRange": [
+    0.92,
+    1.08
+   ],
+   "density": 3160,
+   "cp": 715,
+   "maxTempC": 1650,
+   "electrical": "semiconductor",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.0003,
+   "maxThickness": 0.02,
+   "applications": "Stiff, corrosion-resistant spreaders and plates.",
+   "color": "#5c6a63",
+   "finish": "ceramic",
+   "sources": [
+    {
+     "property": "Conductivity, density, specific heat",
+     "ref": "nistsic"
+    },
+    {
+     "property": "Temperature limit, electrical class",
+     "ref": "accsic"
+    }
+   ],
+   "assumptions": [
+    "Resistivity depends on doping, so it is not counted as electrical insulation."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "aln",
+   "name": "Aluminum nitride",
+   "category": "Ceramic",
+   "roles": [
+    "solid"
+   ],
+   "kz": 160,
+   "kxy": 160,
+   "kRange": [
+    0.875,
+    1.125
+   ],
+   "density": 3260,
+   "cp": 740,
+   "maxTempC": 700,
+   "maxTempNote": "Surface oxidation in air begins above this",
+   "electrical": "insulator",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.00025,
+   "maxThickness": 0.01,
+   "applications": "Electrically insulating spreaders and substrates.",
+   "color": "#d8d4c8",
+   "finish": "ceramic",
+   "sources": [
+    {
+     "property": "All properties",
+     "ref": "accaln"
+    }
+   ],
+   "assumptions": [
+    "Midpoint of the supplier range of 140 to 180 W/m·K."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "al2o3",
+   "name": "Aluminum oxide, 99.5%",
+   "category": "Ceramic",
+   "roles": [
+    "solid"
+   ],
+   "kz": 33,
+   "kxy": 33,
+   "kRange": [
+    0.9,
+    1.06
+   ],
+   "density": 3984,
+   "cp": 755,
+   "maxTempC": 1750,
+   "electrical": "insulator",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.00025,
+   "maxThickness": 0.01,
+   "applications": "Low-cost electrical isolation.",
+   "color": "#eeeae0",
+   "finish": "ceramic",
+   "sources": [
+    {
+     "property": "Conductivity, density, specific heat",
+     "ref": "nistalo"
+    },
+    {
+     "property": "Temperature limit, electrical class",
+     "ref": "accalo"
+    }
+   ],
+   "assumptions": [
+    "Values at 20 °C."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "diamond",
+   "name": "CVD diamond TM180",
+   "category": "Carbon",
+   "roles": [
+    "solid"
+   ],
+   "kz": 1800,
+   "kxy": 1800,
+   "kRange": [
+    0.83,
+    1.05
+   ],
+   "density": 3520,
+   "cp": 520,
+   "maxTempC": null,
+   "electrical": "insulator",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0.000002,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.0001,
+   "maxThickness": 0.002,
+   "applications": "Hotspot spreaders next to the die.",
+   "color": "#bfe3ee",
+   "finish": "crystal",
+   "sources": [
+    {
+     "property": "All properties",
+     "ref": "mwrf"
+    }
+   ],
+   "assumptions": [
+    "Datasheet minimum at 300 K; lower range follows the 425 K value.",
+    "Isotropy assumed."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "cudia_cr",
+   "name": "Copper–chromium–diamond, 50 vol%",
+   "category": "Composite",
+   "roles": [
+    "solid"
+   ],
+   "kz": 658,
+   "kxy": 658,
+   "kRange": [
+    0.75,
+    1.05
+   ],
+   "density": 6240,
+   "cp": null,
+   "maxTempC": null,
+   "electrical": "conductor",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.0005,
+   "maxThickness": 0.005,
+   "applications": "High-end spreaders. Laboratory-scale result.",
+   "color": "#a98a66",
+   "finish": "metal",
+   "sources": [
+    {
+     "property": "Conductivity",
+     "ref": "cucr"
+    }
+   ],
+   "assumptions": [
+    "Best laboratory value, measured at 50 °C.",
+    "Density is a rule-of-mixtures estimate from 8960 and 3520 kg/m³, ignoring chromium and porosity."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "cudia_com",
+   "name": "Copper–diamond, commercial (measured)",
+   "category": "Composite",
+   "roles": [
+    "solid"
+   ],
+   "kz": 223,
+   "kxy": 223,
+   "kRange": [
+    0.95,
+    1.05
+   ],
+   "density": 5499,
+   "cp": 439,
+   "maxTempC": null,
+   "electrical": "conductor",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0,
+   "contactBasis": "Assumption: 2 mm²·K/W for a well-made bonded or soldered joint. Applies only when this layer meets another solid directly; set to zero over a thermal interface layer.",
+   "minThickness": 0.0005,
+   "maxThickness": 0.005,
+   "applications": "A cautionary data point: weak interfaces made this part worse than copper.",
+   "color": "#8d7a63",
+   "finish": "metal",
+   "sources": [
+    {
+     "property": "All properties",
+     "ref": "sandia"
+    }
+   ],
+   "assumptions": [
+    "Measured through the thickness; assumed isotropic."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "grease",
+   "name": "Thermal grease X23-7921-5",
+   "category": "Interface",
+   "roles": [
+    "tim"
+   ],
+   "kz": 6,
+   "kxy": 6,
+   "kRange": [
+    0.75,
+    1.05
+   ],
+   "density": 2800,
+   "cp": null,
+   "maxTempC": null,
+   "electrical": "conductor",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 8.299999999999999e-7,
+   "contactBasis": "Derived: datasheet total of 5.0 mm²·K/W at 25 µm, minus 25 µm ÷ 6.0 W/m·K = 4.17.",
+   "minThickness": 0.000019999999999999998,
+   "maxThickness": 0.00015,
+   "applications": "Die-to-lid and lid-to-plate interfaces.",
+   "color": "#9aa3ad",
+   "finish": "paste",
+   "sources": [
+    {
+     "property": "Conductivity, density, resistance",
+     "ref": "shinetsu"
+    }
+   ],
+   "assumptions": [
+    "Aluminum-filled, so conservatively not counted as electrical insulation.",
+    "Pump-out and ageing are not modeled."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "pad",
+   "name": "Gap pad TGP 5000",
+   "category": "Interface",
+   "roles": [
+    "tim"
+   ],
+   "kz": 5,
+   "kxy": 5,
+   "kRange": [
+    0.85,
+    1.05
+   ],
+   "density": 3600,
+   "cp": 1000,
+   "maxTempC": 200,
+   "electrical": "insulator",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0.000009999999999999999,
+   "contactBasis": "Assumption: 10 mm²·K/W. The product page gives no contact value.",
+   "minThickness": 0.000508,
+   "maxThickness": 0.003175,
+   "applications": "Filling large, uneven gaps. A poor choice for a high-flux die.",
+   "color": "#7fae8b",
+   "finish": "paste",
+   "sources": [
+    {
+     "property": "All properties",
+     "ref": "henkel"
+    }
+   ],
+   "assumptions": [
+    "Compression under load is not modeled."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "indium",
+   "name": "Indium solder TIM",
+   "category": "Interface",
+   "roles": [
+    "tim"
+   ],
+   "kz": 86,
+   "kxy": 86,
+   "kRange": [
+    0.85,
+    1.02
+   ],
+   "density": 7310,
+   "cp": null,
+   "maxTempC": 157,
+   "maxTempNote": "Melting point; keep a margin below it",
+   "electrical": "conductor",
+   "costPerKg": 370,
+   "carbonPerKg": null,
+   "contactDefault": 0.000001,
+   "contactBasis": "Derived estimate: supplier figure of 2 mm²·K/W total, minus about 1 mm²·K/W for a 90 µm bond line at 86 W/m·K.",
+   "minThickness": 0.000049999999999999996,
+   "maxThickness": 0.0003,
+   "applications": "High-flux die attach. Needs metallized surfaces and reflow.",
+   "color": "#cfd6e6",
+   "finish": "metal",
+   "sources": [
+    {
+     "property": "Conductivity, melting point",
+     "ref": "indium"
+    },
+    {
+     "property": "Interface resistance",
+     "ref": "indium2"
+    },
+    {
+     "property": "Density",
+     "ref": "nistdens"
+    },
+    {
+     "property": "Price",
+     "ref": "usgs"
+    }
+   ],
+   "assumptions": [
+    "Void-free joint assumed.",
+    "Between a lid and a cold plate this would normally be a compressible foil, whose joint resistance may differ."
+   ],
+   "origin": "library"
+  },
+  {
+   "id": "bnepoxy",
+   "name": "Boron nitride–epoxy, densified",
+   "category": "Composite",
+   "roles": [
+    "tim",
+    "solid"
+   ],
+   "kz": 7,
+   "kxy": 7,
+   "kRange": [
+    0.43,
+    1.05
+   ],
+   "density": 1720,
+   "cp": null,
+   "maxTempC": null,
+   "electrical": "insulator",
+   "costPerKg": null,
+   "carbonPerKg": null,
+   "contactDefault": 0.0000049999999999999996,
+   "contactBasis": "Assumption: 5 mm²·K/W. Not reported in the source.",
+   "minThickness": 0.000049999999999999996,
+   "maxThickness": 0.003,
+   "applications": "Electrically insulating bond layers.",
+   "color": "#e9e6da",
+   "finish": "ceramic",
+   "sources": [
+    {
+     "property": "Conductivity, density",
+     "ref": "bnepoxy"
+    }
+   ],
+   "assumptions": [
+    "Laboratory result; the same mixture cured without pressure gave about 3 W/m·K, which sets the lower range."
+   ],
+   "origin": "library"
+  }
+ ],
+ "sources": {
+  "digikey": {
+   "id": "digikey",
+   "title": "Thermal Conductivity: What is it and Why You Should Care",
+   "publisher": "DigiKey",
+   "date": "Accessed Dec 2026",
+   "url": "https://www.digikey.hk/en/articles/thermal-conductivity-what-is-it-and-why-you-should-care",
+   "note": "Bulk table: C11000 copper 388, 6061-T6 aluminum 167 W/m·K."
+  },
+  "copperorg": {
+   "id": "copperorg",
+   "title": "Introduction to Copper: Fact Sheets",
+   "publisher": "Copper Development Association",
+   "date": "Aug 2001",
+   "url": "https://copper.org/publications/newsletters/innovations/2001/08/intro_fac.php",
+   "note": "High-conductivity copper 397 W/m·K at 20 °C (upper end of our range)."
+  },
+  "nist6061": {
+   "id": "nist6061",
+   "title": "Material Properties: 6061-T6 Aluminum (UNS A96061)",
+   "publisher": "NIST Cryogenics",
+   "date": "Accessed Dec 2026",
+   "url": "https://trc.nist.gov/cryogenics/materials/6061%20Aluminum/6061_T6Aluminum_rev.htm",
+   "note": "Curve fits evaluated at 300 K: 155 W/m·K, 954 J/kg·K (±5%)."
+  },
+  "nistdens": {
+   "id": "nistdens",
+   "title": "X-Ray Mass Attenuation Coefficients, Table 1",
+   "publisher": "NIST",
+   "date": "Accessed Dec 2026",
+   "url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+   "note": "Elemental densities: Cu 8.960, In 7.310 g/cm³. Aluminum entry used for 6061."
+  },
+  "sandia": {
+   "id": "sandia",
+   "title": "Thermal Characterization and Properties of a Copper-Diamond Composite (SAND2014-17329)",
+   "publisher": "Sandia National Laboratories",
+   "date": "Sep 2014",
+   "url": "https://www.osti.gov/servlets/purl/1322267",
+   "note": "Commercial hot-pressed part, about 66 vol% diamond: 223 W/m·K, 5.499 g/cm³, 438.9 J/kg·K at room temperature."
+  },
+  "cucr": {
+   "id": "cucr",
+   "title": "Thermal conductivity enhancement of copper–diamond composites by sintering with chromium additive",
+   "publisher": "Mańkowski et al. J. Therm. Anal. Calorim. 116, 881–885",
+   "date": "2014",
+   "url": "https://link.springer.com/doi/10.1007/s10973-013-3604-3",
+   "note": "50 vol% diamond: 658 W/m·K at 50 °C. The authors quote an ideal-interface Maxwell value of 842.1 W/m·K for the same mixture."
+  },
+  "panasonic": {
+   "id": "panasonic",
+   "title": "“PGS” Graphite Sheets, type EYG",
+   "publisher": "Panasonic Industry",
+   "date": "1 Apr 2021",
+   "url": "https://www.farnell.com/datasheets/3228294.pdf",
+   "note": "Characteristics table: 100 µm sheet 700 W/m·K and 0.85 g/cm³; 50 µm sheet 1300 W/m·K and 1.70 g/cm³; withstands 400 °C."
+  },
+  "panasonic05": {
+   "id": "panasonic05",
+   "title": "Pyrolytic Graphite Sheet (PGS) product deck",
+   "publisher": "Panasonic Industrial Company",
+   "date": "6 Jan 2005",
+   "url": "https://www.sierraic.com/buy_online/download/datasheet/664117/EYGS131810",
+   "note": "c-axis conductivity of approximately 15 W/m·K, for the 100 µm sheet."
+  },
+  "poco": {
+   "id": "poco",
+   "title": "Typical Properties of Industrial Graphite Grades",
+   "publisher": "Entegris POCO Materials",
+   "date": "Accessed Dec 2026",
+   "url": "https://poco.entegris.com/en/home/resources/reference-materials/spec-sheet/industrial-graphite-grade-chart.html?download=1",
+   "note": "AXF-5Q: 95 W/m·K (listed as an estimated value), 1.78 g/cm³, oxidation threshold 450 °C."
+  },
+  "ioffe": {
+   "id": "ioffe",
+   "title": "Si: Thermal properties; Mechanical properties",
+   "publisher": "Ioffe Institute NSM Archive",
+   "date": "Accessed Dec 2026",
+   "url": "https://www.ioffe.ru/SVA/NSM/Semicond/Si/thermal.html",
+   "note": "130 W/m·K, 700 J/kg·K; density 2.329 g/cm³ on the companion page."
+  },
+  "nistsic": {
+   "id": "nistsic",
+   "title": "Property Data Summary: Sintered Silicon Carbide",
+   "publisher": "NIST Ceramics Data Portal (SRD 30)",
+   "date": "Accessed Dec 2026",
+   "url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdscs",
+   "note": "114 W/m·K (±8%), 3.16 g/cm³, 715 J/kg·K at 20 °C."
+  },
+  "accsic": {
+   "id": "accsic",
+   "title": "Silicon Carbide, SiC Ceramic Properties",
+   "publisher": "Accuratus",
+   "date": "2013",
+   "url": "https://accuratus.com/silicar.html",
+   "note": "Maximum use temperature 1650 °C; resistivity 10² to 10⁶ ohm·cm, dopant dependent."
+  },
+  "nistalo": {
+   "id": "nistalo",
+   "title": "Property Data Summary: Sintered Alumina (99.5% or purer)",
+   "publisher": "NIST Ceramics Data Portal",
+   "date": "Accessed Dec 2026",
+   "url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+   "note": "33 ± 2 W/m·K, 3.984 g/cm³, 755 J/kg·K at 20 °C."
+  },
+  "accalo": {
+   "id": "accalo",
+   "title": "Aluminum Oxide, Al2O3 Ceramic Properties",
+   "publisher": "Accuratus",
+   "date": "2013",
+   "url": "https://accuratus.com/alumox.html",
+   "note": "99.5% grade: maximum use temperature 1750 °C, resistivity above 10¹⁴ ohm·cm."
+  },
+  "accaln": {
+   "id": "accaln",
+   "title": "Aluminum Nitride, AlN Ceramic Properties",
+   "publisher": "Accuratus",
+   "date": "2013",
+   "url": "https://accuratus.com/alumni.html",
+   "note": "140 to 180 W/m·K, 3.26 g/cm³, 740 J/kg·K, surface oxidation in air above 700 °C."
+  },
+  "accbn": {
+   "id": "accbn",
+   "title": "Boron Nitride, BN Ceramic Properties (hot-pressed grade BO)",
+   "publisher": "Accuratus",
+   "date": "2013",
+   "url": "https://accuratus.com/boron.html",
+   "note": "30 and 33 W/m·K parallel and perpendicular to pressing, 1.9 g/cm³, 1610 J/kg·K."
+  },
+  "bnepoxy": {
+   "id": "bnepoxy",
+   "title": "Densification: A Route towards Enhanced Thermal Conductivity of Epoxy Composites",
+   "publisher": "Moradi et al. Polymers 13(2), 286",
+   "date": "17 Jan 2021",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33477305/",
+   "note": "BN-filled epoxy: about 3 W/m·K cured at ambient pressure, about 7 W/m·K densified; density 1.55 to 1.72 g/cm³."
+  },
+  "epoxy": {
+   "id": "epoxy",
+   "title": "Thermal Conductivity and Cure Kinetics of Epoxy-Boron Nitride Composites: A Review",
+   "publisher": "Materials (MDPI) 13, 3634",
+   "date": "17 Aug 2020",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7476057",
+   "note": "Neat epoxy typically around 0.2 W/m·K."
+  },
+  "mwrf": {
+   "id": "mwrf",
+   "title": "Diamond is Precious for Thermal Dissipation",
+   "publisher": "Microwaves & RF (Element Six Diafilm TM grades)",
+   "date": "2 Mar 2017",
+   "url": "https://www.mwrf.com/technologies/article/21848133/diamond-is-precious-for-thermal-dissipation",
+   "note": "TM180: above 1800 W/m·K at 300 K and above 1500 at 425 K; 3.52 g/cm³; 520 J/kg·K."
+  },
+  "shinetsu": {
+   "id": "shinetsu",
+   "title": "X23-7921-5 Technical Data Sheet",
+   "publisher": "Shin-Etsu MicroSi",
+   "date": "Jul 2019",
+   "url": "https://cdn.microsi.com/wp-content/uploads/2019/07/X23-7921-5-TDS-July-2019-.pdf",
+   "note": "6.0 W/m·K, specific gravity 2.8, thermal resistance 5.0 mm²·K/W at a 25 µm bond line."
+  },
+  "henkel": {
+   "id": "henkel",
+   "title": "BERGQUIST GAP PAD TGP 5000",
+   "publisher": "Henkel",
+   "date": "Accessed Dec 2026",
+   "url": "https://www.henkel-adhesives.com/ca/en/product/thermal-gap-pad-materials/bergquist_gap_padtgp5000.html",
+   "note": "5.0 W/m·K, 3.6 g/cm³, 1000 J/kg·K, 0.508 to 3.175 mm, −60 to 200 °C."
+  },
+  "indium": {
+   "id": "indium",
+   "title": "Indium Based Solder Thermal Interface Materials, PDS 100407 R0",
+   "publisher": "Indium Corporation",
+   "date": "2025",
+   "url": "https://www.indium.com/wp-content/uploads/2025/08/Indium-Based-Solder-Thermal-Interface-Materials-PDS-100407-R0.pdf",
+   "note": "86 W/m·K, melting point about 157 °C."
+  },
+  "indium2": {
+   "id": "indium2",
+   "title": "Thermal interface materials (product page)",
+   "publisher": "Indium Corporation",
+   "date": "Accessed Dec 2026",
+   "url": "https://www.indium.com/tw/products/thermal-interface-materials/",
+   "note": "Metal TIM interface resistance figure of 0.02 cm²·°C/W, i.e. 2 mm²·K/W."
+  },
+  "usgs": {
+   "id": "usgs",
+   "title": "Mineral Commodity Summaries 2026",
+   "publisher": "U.S. Geological Survey",
+   "date": "Feb 2026",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+   "note": "2025 estimated U.S. averages: copper cathode 490 ¢/lb, aluminum ingot 180 ¢/lb, indium $370/kg (table value; the text of the same chapter says $390)."
+  },
+  "ica": {
+   "id": "ica",
+   "title": "Copper Cathode Life Cycle Assessment Summary Report, Global 2026",
+   "publisher": "International Copper Association",
+   "date": "2026",
+   "url": "https://internationalcopper.org/wp-content/uploads/2026/10/ICA-LCA-Global-Summary-2026.pdf",
+   "note": "3.52 kg CO2e per kg copper cathode, cradle to gate."
+  },
+  "iai": {
+   "id": "iai",
+   "title": "Low carbon aluminium factsheet",
+   "publisher": "International Aluminium Institute",
+   "date": "2025",
+   "url": "https://international-aluminium.org/landing/low-carbon-aluminium-factsheet/",
+   "note": "14.8 t CO2e per tonne primary aluminium, 2023 global average. Primary metal only; recycled metal is far lower."
+  },
+  "nvidia": {
+   "id": "nvidia",
+   "title": "NVIDIA Hopper Architecture In-Depth",
+   "publisher": "NVIDIA Developer Blog",
+   "date": "22 Mar 2022",
+   "url": "https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/",
+   "note": "H100 SXM5: 700 W, 814 mm² die. The page labels these as preliminary."
+  },
+  "coldplate": {
+   "id": "coldplate",
+   "title": "Cooling Channel Design Optimization for High Power Multi-Chip Packages (DETC2026-195024)",
+   "publisher": "arXiv 2605.20657",
+   "date": "Jun 2026",
+   "url": "https://arxiv.org/pdf/2605.20657",
+   "note": "Uses an effective channel heat transfer coefficient of 1.0 × 10⁵ W/m²·K; context for our lower base-area value."
+  },
+  "muzychka03": {
+   "id": "muzychka03",
+   "title": "Thermal Spreading Resistance of Eccentric Heat Sources on Rectangular Flux Channels",
+   "publisher": "Muzychka, Culham, Yovanovich. J. Electronic Packaging 125",
+   "date": "2003",
+   "url": "https://uwaterloo.ca/microelectronics-heat-transfer-laboratory/sites/default/files/uploads/documents/spreading_resistance_3-mhtl03-1.pdf",
+   "note": "Fourier-series solution used as the independent benchmark."
+  },
+  "muzychka04": {
+   "id": "muzychka04",
+   "title": "Thermal Spreading Resistance in Compound and Orthotropic Systems",
+   "publisher": "Muzychka, Yovanovich, Culham. J. Thermophysics and Heat Transfer 18(1)",
+   "date": "2004",
+   "url": "https://uwaterloo.ca/microelectronics-heat-transfer-laboratory/sites/default/files/uploads/documents/spreading_resistance_3-mhtl04-27.pdf",
+   "note": "Orthotropic transform used to benchmark anisotropic layers."
+  },
+  "comsol": {
+   "id": "comsol",
+   "title": "The Heat Transfer in Solids Interface, COMSOL 6.3",
+   "publisher": "COMSOL",
+   "date": "2024",
+   "url": "https://doc.comsol.com/6.3/doc/com.comsol.help.heat/heat_ug_interfaces.08.31.html",
+   "note": "Reference for the solid-domain heat equation and Fourier law."
+  },
+  "doe": {
+   "id": "doe",
+   "title": "Best Practices Guide for Energy-Efficient Data Center Design",
+   "publisher": "U.S. DOE / NREL",
+   "date": "Revised Jul 2024",
+   "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design_0.pdf",
+   "note": "PUE definition and benchmarks (standard 1.6, good 1.4, better 1.1); warmer chilled water improves chiller efficiency."
+  },
+  "egrid": {
+   "id": "egrid",
+   "title": "eGRID Summary Data, eGRID2023",
+   "publisher": "U.S. EPA",
+   "date": "2025",
+   "url": "https://www.epa.gov/egrid/summary-data",
+   "note": "U.S. average 770.884 lb CO2e/MWh, i.e. 0.350 kg/kWh."
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "tests": 54,
+ "slab": [
+  {
+   "case": "Copper, 388",
+   "grid": "coarse",
+   "analytic": 36.54982825592927,
+   "solver": 36.206726723970995,
+   "errPct": -0.9387226926370507,
+   "meanErrPct": 2.0904567330466195,
+   "cells": 243,
+   "iterations": 38
+  },
+  {
+   "case": "Copper, 388",
+   "grid": "medium",
+   "analytic": 36.54982825592927,
+   "solver": 36.396903238785995,
+   "errPct": -0.41840146572635906,
+   "meanErrPct": 0.7650834481954139,
+   "cells": 1200,
+   "iterations": 65
+  },
+  {
+   "case": "Copper, 388",
+   "grid": "fine",
+   "analytic": 36.54982825592927,
+   "solver": 36.511567449613196,
+   "errPct": -0.10468122051946471,
+   "meanErrPct": 0.2124522677516394,
+   "cells": 8370,
+   "iterations": 134
+  },
+  {
+   "case": "Aluminum, 167",
+   "grid": "coarse",
+   "analytic": 51.72523525617614,
+   "solver": 51.1770432876268,
+   "errPct": -1.059815321930091,
+   "meanErrPct": 2.171500135283222,
+   "cells": 243,
+   "iterations": 32
+  },
+  {
+   "case": "Aluminum, 167",
+   "grid": "medium",
+   "analytic": 51.72523525617614,
+   "solver": 51.486216715423424,
+   "errPct": -0.46209270884693954,
+   "meanErrPct": 0.8161776605625892,
+   "cells": 1200,
+   "iterations": 53
+  },
+  {
+   "case": "Aluminum, 167",
+   "grid": "fine",
+   "analytic": 51.72523525617614,
+   "solver": 51.66435771617563,
+   "errPct": -0.11769408045996244,
+   "meanErrPct": 0.23417395554430342,
+   "cells": 8370,
+   "iterations": 109
+  },
+  {
+   "case": "Graphite, 15 through and 700 in plane",
+   "grid": "coarse",
+   "analytic": 107.41029546131779,
+   "solver": 109.93157742807196,
+   "errPct": 2.347337334773636,
+   "meanErrPct": 8.817489609269913,
+   "cells": 243,
+   "iterations": 55
+  },
+  {
+   "case": "Graphite, 15 through and 700 in plane",
+   "grid": "medium",
+   "analytic": 107.41029546131779,
+   "solver": 108.19687760912262,
+   "errPct": 0.7323154120622455,
+   "meanErrPct": 3.6849010513652525,
+   "cells": 1200,
+   "iterations": 91
+  },
+  {
+   "case": "Graphite, 15 through and 700 in plane",
+   "grid": "fine",
+   "analytic": 107.41029546131779,
+   "solver": 107.66066541759857,
+   "errPct": 0.23309679505625347,
+   "meanErrPct": 1.2896679024000601,
+   "cells": 8370,
+   "iterations": 188
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+1
+00:00:00,800 --> 00:00:02,830
+Every time you ask an AI a question,
+
+2
+00:00:02,860 --> 00:00:05,220
+a chip somewhere gets really hot.
+
+3
+00:00:05,340 --> 00:00:07,126
+And as those chips get more powerful,
+
+4
+00:00:07,156 --> 00:00:08,572
+keeping them cool is turning into one
+
+5
+00:00:08,602 --> 00:00:10,940
+of the hard problems in engineering.
+
+6
+00:00:11,240 --> 00:00:14,512
+So… what if you could try out better cooling materials,
+
+7
+00:00:14,542 --> 00:00:16,300
+before you ever built one?
+
+8
+00:00:17,050 --> 00:00:19,230
+That's why we built ThermoForge.
+
+9
+00:00:19,260 --> 00:00:20,417
+It's a thermal materials lab
+
+10
+00:00:20,447 --> 00:00:22,330
+that runs right in your browser.
+
+11
+00:00:23,085 --> 00:00:26,145
+Because picking a cooling stack is always a compromise.
+
+12
+00:00:26,355 --> 00:00:28,119
+The best conductor might be too heavy,
+
+13
+00:00:28,149 --> 00:00:30,565
+too thick, or just too expensive.
+
+14
+00:00:31,390 --> 00:00:33,421
+ThermoForge lets you see those trade-offs,
+
+15
+00:00:33,451 --> 00:00:36,600
+with real material data… and real physics.
+
+16
+00:00:36,850 --> 00:00:41,140
+Okay, let's try it. Here's a 700-watt AI accelerator.
+
+17
+00:00:41,170 --> 00:00:43,110
+The power and die size are published.
+
+18
+00:00:43,190 --> 00:00:45,370
+The cooling on top is our own example.
+
+19
+00:00:46,245 --> 00:00:47,595
+You can change anything.
+
+20
+00:00:47,625 --> 00:00:51,310
+Turn up the heat. Swap the thermal grease for indium.
+
+21
+00:00:52,115 --> 00:00:53,555
+Change how thick a layer is.
+
+22
+00:00:53,705 --> 00:00:55,595
+The temperatures update as you go.
+
+23
+00:00:56,500 --> 00:00:58,118
+And if you pull the stack apart,
+
+24
+00:00:58,148 --> 00:01:00,500
+you can see what every layer is doing.
+
+25
+00:01:01,250 --> 00:01:03,940
+And no, this isn't an AI guessing.
+
+26
+00:01:04,000 --> 00:01:06,142
+It's solving how heat actually moves,
+
+27
+00:01:06,172 --> 00:01:10,080
+in three dimensions, across more than 46,000 cells.
+
+28
+00:01:11,007 --> 00:01:13,807
+Our starting design peaks at about 93 degrees.
+
+29
+00:01:14,037 --> 00:01:15,977
+That's almost 8 degrees too hot.
+
+30
+00:01:16,763 --> 00:01:18,783
+So where's the heat getting stuck?
+
+31
+00:01:18,913 --> 00:01:21,173
+This chart shows you, layer by layer.
+
+32
+00:01:21,890 --> 00:01:23,578
+And because real materials vary,
+
+33
+00:01:23,608 --> 00:01:25,900
+it also tells you how sure you can be.
+
+34
+00:01:26,250 --> 00:01:28,380
+Alright, let's find something better.
+
+35
+00:01:28,610 --> 00:01:32,140
+We set our limits: how hot, how thick, how heavy.
+
+36
+00:01:32,770 --> 00:01:34,540
+Then the optimizer gets to work,
+
+37
+00:01:34,570 --> 00:01:36,736
+running the physics on thousands of designs,
+
+38
+00:01:36,766 --> 00:01:39,850
+out of more than 72,000 possibilities.
+
+39
+00:01:40,540 --> 00:01:42,030
+And here's what it found.
+
+40
+00:01:42,070 --> 00:01:44,900
+Indium at both joints, and much thinner copper.
+
+41
+00:01:45,470 --> 00:01:47,418
+It runs more than 8 degrees cooler…
+
+42
+00:01:47,448 --> 00:01:49,900
+and it weighs less than half as much.
+
+43
+00:01:50,750 --> 00:01:54,127
+Put them side by side, with the same heat, the same coolant,
+
+44
+00:01:54,157 --> 00:01:57,290
+and the same color scale, and you can really see it.
+
+45
+00:01:58,310 --> 00:02:00,840
+So what would that mean for 10,000 chips?
+
+46
+00:02:01,160 --> 00:02:02,940
+Honestly… it depends.
+
+47
+00:02:04,000 --> 00:02:06,980
+A cooler chip doesn't cut your power bill all by itself.
+
+48
+00:02:07,180 --> 00:02:09,530
+So ThermoForge won't claim any savings until
+
+49
+00:02:09,560 --> 00:02:12,100
+you tell it how your cooling plant responds.
+
+50
+00:02:12,450 --> 00:02:14,670
+We wanted you to be able to check our work.
+
+51
+00:02:14,780 --> 00:02:17,200
+Every material links back to its sources.
+
+52
+00:02:18,145 --> 00:02:21,175
+And we tested the solver against a published solution.
+
+53
+00:02:21,225 --> 00:02:24,035
+The peak temperature came within a quarter of a percent.
+
+54
+00:02:24,960 --> 00:02:26,454
+It's still an early prototype,
+
+55
+00:02:26,484 --> 00:02:29,200
+and none of this has been tested on real hardware yet.
+
+56
+00:02:29,270 --> 00:02:31,800
+But it can help you decide what's worth building.
+
+57
+00:02:32,500 --> 00:02:34,160
+That's ThermoForge.
+
+58
+00:02:34,200 --> 00:02:37,710
+Engineer the materials that cool the future of AI.
